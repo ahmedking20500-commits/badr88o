@@ -1,0 +1,15 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "description": "Discord Ticket Bot",
+  "main": "dist/bot.obfuscated.js",
+  "scripts": {
+    "build": "node build-obfuscated.js",
+    "obfuscate": "node build-obfuscated.js",
+    "start": "node dist/bot.obfuscated.js",
+    "start:src": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
